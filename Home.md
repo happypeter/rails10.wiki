@@ -1,1 +1,2 @@
-[ideas](ideas)
+- [[ideas]]
+- [[课表]]
