@@ -1,1 +1,1 @@
-Welcome to the rails10 wiki!
+[ideas](ideas)
