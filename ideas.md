@@ -12,6 +12,8 @@ Sinatra does not have routing, and view+controller+stuff can be put in one file,
 
 rails10 中要避免求全，例如完全介绍 windows 下的安装。编辑器不要做强行要求，只是推荐 vim. 不要聊太多 vim 的知识，不用 vim 的人会很反感。
 
+rails10 中每推荐一本书，最好给出类似书的书评。考证要周密，最好推荐要鲜明确凿，只推荐一本。
+
 ### Ref
 
 - [http://ruby-china.org/wiki/experience-for-newbes](http://ruby-china.org/wiki/experience-for-newbes)
