@@ -9,3 +9,11 @@ Sinatra does not have routing, and view+controller+stuff can be put in one file,
 - 他们学这个是为了，施展自己的创造里，做出精湛的 web app, 而不是去考试。
 
 所以教程要从 0 开始做，步步为营。要让大家做出东西，同时要让大家理解。没有冗长的理论，只有保证不让大家迷路的实用性知识。
+
+rails10 中要避免求全，例如完全介绍 windows 下的安装。编辑器不要做强行要求，只是推荐 vim.
+
+### Ref
+
+- [http://ruby-china.org/wiki/experience-for-newbes](http://ruby-china.org/wiki/experience-for-newbes)
+
+  这里面提到的记笔记，操作系统选择等问题，rail10 中也应该提到。要避免的是：不要跟新手瞎扯的太远，lisp 大家很可能都没用过，拿出来做对比对新手没有实际帮助。《Ruby程序语言中文版》根本就不适合初学者，为何要聊个没完。系统选 64 位还是 32 位对初学者来说没有必要在意，因为后期转换是没有成本的。还是要在说每句话的时候都要想着读者是否有收获，而不是想着炫耀自己。
