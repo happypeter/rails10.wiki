@@ -36,3 +36,5 @@ jquery 可以讲，突出动手，动手的快乐成为课程的买点。
   "show don't tell" is great, but this has gone too far. Too many new concepts flow out the same time. I will go "show don't tell" myself, but I will control the number of new concepts in each go. And I make make good examples so that things come natural to people.
 
 - [TDD](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) is nice.
+
+- [SublimeText2](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) really really sexy and newbie friendly, and a bit better to use for teaching as well
