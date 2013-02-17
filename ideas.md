@@ -37,4 +37,4 @@ jquery 可以讲，突出动手，动手的快乐成为课程的买点。
 
 - [TDD](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) is nice.
 
-- [SublimeText2](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) really really sexy and newbie friendly, and a bit better to use for teaching as well
+- [SublimeText2](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) really really sexy and newbie friendly, and a bit better to use for teaching as well Edit: but it's $70 for the license, and I can use nerdtree for vim, if I want to show people the file tree structure anyway.
