@@ -23,16 +23,14 @@ jquery 可以讲，突出动手，动手的快乐成为课程的买点。
 - [http://ruby-china.org/wiki/experience-for-newbes](http://ruby-china.org/wiki/experience-for-newbes)
 
   这里面提到的记笔记，操作系统选择等问题，rail10 中也应该提到。要避免的是：不要跟新手瞎扯的太远，lisp 大家很可能都没用过，拿出来做对比对新手没有实际帮助。《Ruby程序语言中文版》根本就不适合初学者，为何要聊个没完。系统选 64 位还是 32 位对初学者来说没有必要在意，因为后期转换是没有成本的。还是要在说每句话的时候都要想着读者是否有收获，而不是想着炫耀自己。
-
 - [http://www.ruby-doc.org/docs/ProgrammingRuby/](http://www.ruby-doc.org/docs/ProgrammingRuby/)
-   rails10 不要去追求理论美感，这些东西有牛人们在他们的书里已经写的很好了。 rails10 注重的是动手做出美丽的项目。
 
+   rails10 不要去追求理论美感，这些东西有牛人们在他们的书里已经写的很好了。 rails10 注重的是动手做出美丽的项目。
 - LRTHW 我最喜欢，符合我自己比较喜欢的教学方式：
 
   - learn by doing
   - show don't tell
   - foolproof
-
 - [rails tutorial video](http://www.youtube.com/watch?v=MiAz0DnnY_k&feature=youtu.be)
 
   "show don't tell" is great, but this has gone too far. Too many new concepts flow out the same time. I will go "show don't tell" myself, but I will control the number of new concepts in each go. And I make make good examples so that things come natural to people.
