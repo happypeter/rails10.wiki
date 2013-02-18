@@ -12,6 +12,8 @@ Sinatra does not have routing, and view+controller+stuff can be put in one file,
 
 rails10 中要避免求全，例如完全介绍 windows 下的安装。编辑器不要做强行要求，只是推荐 vim. 不要聊太多 vim 的知识，不用 vim 的人会很反感。Edit: 如果你是个 pragmatic 的程序员，如果你认为 opinionated 是对的，那么为了避谈发杂的编辑器，而推荐大家用 gedit 是不厚道的行为。所以和 ruby 和 git/bash 等东西一样，还是要恰当的聊。
 
+顺序还是象我年前 happycasts 线下活动的思路一样，先前端，通过写html让大家熟悉系统和编辑器的使用，JS不和RAILS混在一起出来。HTML的F0RM讲完后顺势引入Server的概念，cGI，RACK，Sinatra，总之就是要概念拆分。
+
 rails10 中每推荐一本书，最好给出类似书的书评。考证要周密，最好推荐要鲜明确凿，只推荐一本。
 
 ruby 语言本身的学习，不用太细。类似于学 git, 够我们这套课程用就好。当人们会写诗了再去咬文嚼字也不迟。
