@@ -47,3 +47,8 @@ http://ruby-china.org/topics/10425
 
 @yedingding
 Sinatra 原语太多，做 API 还可以，但是做 API 应该不是初学者的诉求。做 Site 就要面临各种选择要用什么，这些可能就是初学者的门槛。我觉得尽量不让用户做选择，另外，不要过早的看到 Rack 这四个字。
+
+### ref
+
+http://www.ucai.cn/course/chapter/2/7/7
+这套课的角度和我想要在 Rails10 做的很类似，介绍 http，sql，等基本概念在先。
