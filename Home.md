@@ -5,3 +5,14 @@
   * 我们需要一个 admin 的人，有权利去关闭所有人的 issue
     我们就可以基于这一点来讲解 csrf 攻击以及 strong parameters 的作用
   * rails 的很多功能点让大家不知所云，我们这门课要给大家掰开一些东西。
+
+Rails10
+Ref:things that made me excited when I got started
+Rails for zombies
+
+
+Week1; tools
+Ignore window, use Mac or Linux use command line, tell people to use command line in the first week, tell people about git and learn a bit with my happycasts or sth. But we will show people how to use all tools along with our coding
+
+Week2: HTML
+Tell people about my html7 course, try to encourage people to do more HTML before they start rails. This is the week for the front end. But in this rails10 lesson we will focus on the part of HTML or http that closely related to the backend. It is not about make great pages here, it is forms, request and response etc.
