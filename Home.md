@@ -17,6 +17,7 @@ Ignore window, use Mac or Linux use command line, tell people to use command lin
 Week2: HTML
 Tell people about my html7 course, try to encourage people to do more HTML before they start rails. This is the week for the front end. But in this rails10 lesson we will focus on the part of HTML or http that closely related to the backend. It is not about make great pages here, it is forms, request and response etc.
 
-
+* good ref
+http://bashooka.com/inspiration/flat-web-ui-design/
 * partial
   在讲解时，不要直接就用 partial，这样大家体会不慎，而应先直接写到页面中去（例如 issue_list)，回头发现要在多个地方复用 partial 然后才显示出 partial 的优势。
