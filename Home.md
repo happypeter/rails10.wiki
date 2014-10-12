@@ -1,6 +1,8 @@
 - [[ideas]]
 - [[课表]]
 
+- 一动手做成一个东西为主线，但是过程中穿插一些动画幻灯片相信能够增色：https://github.com/happypeter/rails10/issues/21
+
 * 这个课肯定是最最入门级的课程了
   * 我们需要一个 admin 的人，有权利去关闭所有人的 issue
     我们就可以基于这一点来讲解 csrf 攻击以及 strong parameters 的作用
