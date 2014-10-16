@@ -1,5 +1,4 @@
 本 repo 的这门课时绝对的 from scratch 课程，所以作为 teaser 是应该做成一个小 demo 的。
-相应的思路拓宽的知识点，虽然也都是实用的，不要讲。
 甚至有些地方也可以让观众存疑，一些结构描述性的内容虽然很重要，也可以先放放。
 
 http://happycasts.net/episodes/50?autoplay=true
@@ -11,8 +10,6 @@ http://happycasts.net/episodes/50?autoplay=true
 既然是动手类 teasing 的项目：
 
 安装环境要有，赞同 https://laracasts.com/series/laravel-5-from-scratch/episodes/1
-
-由于环境搭建已经花了大篇幅了，所以代码中就只是实现一些基本的 CRUD 操作就得了，加上 auth 就太复杂了
 
 railsforzombies 中也没有 auth
 https://laracasts.com/series/laravel-5-from-scratch 也没有
