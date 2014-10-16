@@ -1,6 +1,14 @@
 - [[ideas]]
 - [[课表]]
 
+
+
+中级内容先不讲：
+
+session 管理，current_user 是怎么来的, authentication ...
+复杂的 route 中级中最好也别讲
+打造常用 form 使用技巧集合
+
 - 一动手做成一个东西为主线，但是过程中穿插一些动画幻灯片相信能够增色：https://github.com/happypeter/rails10/issues/21
 
 * 这个课肯定是最最入门级的课程了
