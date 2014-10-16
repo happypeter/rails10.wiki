@@ -58,3 +58,35 @@ form_tag 等这些重要的功能也不能往深处讲，不然就拔不出来�
 
 把用户管理部分去掉就行了
 评论和 News 中多给加上一个 author_name
+### Ref
+
+- [http://ruby-china.org/wiki/experience-for-newbes](http://ruby-china.org/wiki/experience-for-newbes)
+
+  这里面提到的记笔记，操作系统选择等问题，rail10 中也应该提到。要避免的是：不要跟新手瞎扯的太远，lisp 大家很可能都没用过，拿出来做对比对新手没有实际帮助。《Ruby程序语言中文版》根本就不适合初学者，为何要聊个没完。系统选 64 位还是 32 位对初学者来说没有必要在意，因为后期转换是没有成本的。还是要在说每句话的时候都要想着读者是否有收获，而不是想着炫耀自己。
+- [http://www.ruby-doc.org/docs/ProgrammingRuby/](http://www.ruby-doc.org/docs/ProgrammingRuby/)
+
+   rails10 不要去追求理论美感，这些东西有牛人们在他们的书里已经写的很好了。 rails10 注重的是动手做出美丽的项目。
+- LRTHW 我最喜欢，符合我自己比较喜欢的教学方式：
+
+  - learn by doing
+  - show don't tell
+  - foolproof
+- [rails tutorial video](http://www.youtube.com/watch?v=MiAz0DnnY_k&feature=youtu.be)
+
+  "show don't tell" is great, but this has gone too far. Too many new concepts flow out the same time. I will go "show don't tell" myself, but I will control the number of new concepts in each go. And I make make good examples so that things come natural to people.
+
+- [TDD](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) is nice.
+
+- [SublimeText2](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) really really sexy and newbie friendly, and a bit better to use for teaching as well Edit: but it's $70 for the license, and I can use nerdtree for vim, if I want to show people the file tree structure anyway.
+
+
+### sinatra or not?
+http://ruby-china.org/topics/10425
+
+@yedingding
+Sinatra 原语太多，做 API 还可以，但是做 API 应该不是初学者的诉求。做 Site 就要面临各种选择要用什么，这些可能就是初学者的门槛。我觉得尽量不让用户做选择，另外，不要过早的看到 Rack 这四个字。
+
+### ref
+
+http://www.ucai.cn/course/chapter/2/7/7
+这套课的角度和我想要在 Rails10 做的很类似，介绍 http，sql，等基本概念在先。
