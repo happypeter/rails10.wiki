@@ -1,17 +1,12 @@
 
-
 中级内容先不讲：
 
 session 管理，current_user 是怎么来的, authentication ...
 复杂的 route 中级中最好也别讲
 打造常用 form 使用技巧集合
 
-- 一动手做成一个东西为主线，但是过程中穿插一些动画幻灯片相信能够增色：https://github.com/happypeter/rails10/issues/21
+- 一动手做成一个东西为主线，看看能不能把 railsforzombies 中最过瘾的东西也弄过来
 
-* 这个课肯定是最最入门级的课程了
-  * 我们需要一个 admin 的人，有权利去关闭所有人的 issue
-    我们就可以基于这一点来讲解 csrf 攻击以及 strong parameters 的作用
-  * rails 的很多功能点让大家不知所云，我们这门课要给大家掰开一些东西。
 
 Rails10
 Ref:things that made me excited when I got started
@@ -68,22 +63,7 @@ form_tag 等这些重要的功能也不能往深处讲，不然就拔不出来�
   - learn by doing
   - show don't tell
   - foolproof
+
 - [rails tutorial video](http://www.youtube.com/watch?v=MiAz0DnnY_k&feature=youtu.be)
 
-  "show don't tell" is great, but this has gone too far. Too many new concepts flow out the same time. I will go "show don't tell" myself, but I will control the number of new concepts in each go. And I make make good examples so that things come natural to people.
 
-- [TDD](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) is nice.
-
-- [SublimeText2](http://www.youtube.com/watch?NR=1&v=bOdn9EdUquo&feature=endscreen) really really sexy and newbie friendly, and a bit better to use for teaching as well Edit: but it's $70 for the license, and I can use nerdtree for vim, if I want to show people the file tree structure anyway.
-
-
-### sinatra or not?
-http://ruby-china.org/topics/10425
-
-@yedingding
-Sinatra 原语太多，做 API 还可以，但是做 API 应该不是初学者的诉求。做 Site 就要面临各种选择要用什么，这些可能就是初学者的门槛。我觉得尽量不让用户做选择，另外，不要过早的看到 Rack 这四个字。
-
-### ref
-
-http://www.ucai.cn/course/chapter/2/7/7
-这套课的角度和我想要在 Rails10 做的很类似，介绍 http，sql，等基本概念在先。
