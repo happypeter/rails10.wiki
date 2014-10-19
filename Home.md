@@ -2,6 +2,8 @@
 - 同样的一个好流程是：从 route -> errro -> 建立 controller#action -> error -> 建立 view
 - 挺好，不管怎么说 database 和 model 都要放到之后讲
 - 再之后就是讲 migration 了
+- 除非笨办法特别能够解释清楚概念，不然还是要用日常开发中最真实的流程来做的，举个例子，可以手动先敲出来一个 controller 但是
+  也要告诉大家 rails g controller 是非常常用的。
 
 中级内容先不讲：
 
