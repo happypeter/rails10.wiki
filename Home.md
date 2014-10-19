@@ -9,6 +9,15 @@
 
 从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面
 
+##### 数据的仓库
+
+
+先用 sql 语句敲几个命令，然后马上转到用 activerecord 语句来插入 Issue 的数据，重构一下页面。
+
+#### 给网页加上耳朵
+
+开始表单讲解。
+
 ### 思路
 - 由一个静态页面抽出 partial 和 layout 这些概念，以及讨论 css 的各种功能是很好的一个引出概念的流程。
 - 同样的一个好流程是：从 route -> error -> 建立 controller#action -> error -> 建立 view
