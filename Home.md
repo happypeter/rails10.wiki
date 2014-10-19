@@ -7,6 +7,11 @@
 如果上一集内容太少，那就和并
 
 ##### 先写一个静态的首页
+- public/ 里面创建一个 index.html
+- 先写一个简单的 header 和 footer ，给出一个 layout.css 控制样式，css 不讲，在文字稿里面贴出来
+- hero 部分就都写上吧，其实也就一个背景图，welcome.css
+- 不写 issue list 了，回头再加
+
 ##### The Rails Way
 
 从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面，
