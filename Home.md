@@ -11,6 +11,7 @@
 - 先写一个简单的 header 和 footer ，给出一个 layout.css 控制样式，css 不讲，在文字稿里面贴出来
 - hero 部分就都写上吧，其实也就一个背景图，welcome.css
 - 不写 issue list 了，回头再加
+- 另加一个 about 页面吧，拷贝 welcome 页面，里面给最简单的内容
 
 ##### The Rails Way
 
