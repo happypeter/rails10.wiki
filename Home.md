@@ -7,6 +7,8 @@
 ##### 先写一个静态的首页
 ##### 响应一次请求的工作流
 
+从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面
+
 ### 思路
 - 由一个静态页面抽出 partial 和 layout 这些概念，以及讨论 css 的各种功能是很好的一个引出概念的流程。
 - 同样的一个好流程是：从 route -> error -> 建立 controller#action -> error -> 建立 view
