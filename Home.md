@@ -1,3 +1,8 @@
+- 由一个静态页面抽出 partial 和 layout 这些概念，以及讨论 css 的各种功能是很好的一个引出概念的流程。
+- 同样的一个好流程是：从 route -> errro -> 建立 controller#action -> error -> 建立 view
+- 挺好，不管怎么说 database 和 model 都要放到之后讲
+- 再之后就是讲 migration 了
+
 中级内容先不讲：
 
 session 管理，current_user 是怎么来的, authentication ...
