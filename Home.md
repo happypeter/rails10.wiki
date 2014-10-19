@@ -32,6 +32,12 @@
 
 ##### Ruby Gems
 
+- 已添加 font-awesome 为例子
+- 说一下 bundler
+- 提一下 rubygems.org
+- 主要是服务动手开发流程，如果方便的话就多少说几句背景知识
+- 或者如果有合适的章节，直接把添加 font-awesome 的步骤插进去也行
+
 ##### 数据的仓库
 
 创建
