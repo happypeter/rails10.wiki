@@ -1,5 +1,6 @@
 - 由一个静态页面抽出 partial 和 layout 这些概念，以及讨论 css 的各种功能是很好的一个引出概念的流程。
-- 同样的一个好流程是：从 route -> errr -> 建立 controller#action -> error -> 建立 view
+- 同样的一个好流程是：从 route -> error -> 建立 controller#action -> error -> 建立 view
+- http://guides.rubyonrails.org/getting_started.html 都是好思路
 - 挺好，不管怎么说 database 和 model 都要放到之后讲
 - 再之后就是讲 migration 了
 - 除非笨办法特别能够解释清楚概念，不然还是要用日常开发中最真实的流程来做的，举个例子，可以手动先敲出来一个 controller 但是
