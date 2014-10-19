@@ -5,14 +5,24 @@
 ##### 安装 rails
 ##### 创建 rails 项目
 ##### 先写一个静态的首页
-##### 响应一次请求的工作流
+##### The Rails Way
 
-从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面
+从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面，
+这样就可以用 erb 了，才会有 layout 和 partial 的概念出来。
+
+对于前端代码本身，rails 也内置了很好的支持。
+- 不用 layout 就没有 jquery 的自动加载
+- 引入 sass 的概念。
+- 慢慢弄
 
 ##### 数据的仓库
 
+创建
+
+    rails g model issues title:string content:string
 
 先用 sql 语句敲几个命令，然后马上转到用 activerecord 语句来插入 Issue 的数据，重构一下页面。
+
 
 ##### 给网页加上耳朵
 
