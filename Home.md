@@ -1,15 +1,3 @@
-### 课程大纲
-
-##### 先写一个静态的首页
-- public/ 里面创建一个 index.html
-- 先写一个简单的 header 和 footer ，给出一个 layout.css 控制样式，css 不讲，在文字稿里面贴出来
-- hero 部分就都写上吧，其实也就一个背景图，welcome.css
-- 不写 issue list 了，回头再加
-- 另加一个 about 页面吧，拷贝 welcome 页面，里面给最简单的内容
-
-##### 重构，重构，重构
-- 没有那么固定，最终还要照顾视频的长度，和观感
-- 所以临时调节一些章节安排没关系
 
 
 ##### The Rails Way
