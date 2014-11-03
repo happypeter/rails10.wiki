@@ -1,14 +1,6 @@
 
-
 ##### The Rails Way
 
-从 route 作为入口，到 controller 再到 view 中，把静态网页的内容给放到 view 里面，
-这样就可以用 erb 了，才会有 layout 和 partial 的概念出来。
-
-对于前端代码本身，rails 也内置了很好的支持。
-- 不用 layout 就没有 jquery 的自动加载
-- 引入 sass 的概念。
-- 慢慢弄
 
 ##### Ruby Gems
 
@@ -38,17 +30,8 @@
 开始表单讲解。如果用户能自己从网页提交新 issue 数据，那是用起来才算方便。这就要用到 form 表单了，表单相当于网页的耳朵，用来听取用户发出的声音。
 
 ### 思路
-- 由一个静态页面抽出 partial 和 layout 这些概念，以及讨论 css 的各种功能是很好的一个引出概念的流程。
-- 同样的一个好流程是：从 route -> error -> 建立 controller#action -> error -> 建立 view
 - http://guides.rubyonrails.org/getting_started.html 都是好思路
-- 挺好，不管怎么说 database 和 model 都要放到之后讲
-- 再之后就是讲 migration 了
-- 除非笨办法特别能够解释清楚概念，不然还是要用日常开发中最真实的流程来做的，举个例子，可以手动先敲出来一个 controller 但是
-  也要告诉大家 rails g controller 是非常常用的。
 
-
-- 课程素材的选取以做成东西为导向，不用因为一个概念很重要就非要讲，项目用不到的就不讲了。
-- 讲课的思路也就以正常的动手思路为导向。不必兼顾太多。
 
 中级内容先不讲：
 
