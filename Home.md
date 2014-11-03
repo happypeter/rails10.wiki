@@ -1,4 +1,3 @@
-
 ##### The Rails Way
 
 
@@ -50,15 +49,3 @@ form_tag 等这些重要的功能也不能往深处讲，不然就拔不出来�
 例子还是选择 http://offline.happycasts.net/
 
 评论和 News 中多给加上一个 author_name
-
-### Ref
-
-- LRTHW 我最喜欢，符合我自己比较喜欢的教学方式：
-
-  - learn by doing
-  - show don't tell
-  - foolproof
-
-- [rails tutorial video](http://www.youtube.com/watch?v=MiAz0DnnY_k&feature=youtu.be)
-
-
