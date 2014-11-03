@@ -34,6 +34,7 @@
   - model should be there
   - Blog.new(params[:blog])
   - post action
+  - strong params
 
 最好能把这个坡拉缓，提前用用 post/model/params/rails console 等工具。
 
