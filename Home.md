@@ -7,7 +7,7 @@
 
 创建
 
-    rails g model issues title:string content:string
+    rails g model issues title:string content:text
 
 先用 sql 语句敲几个命令，然后马上转到用 activerecord 语句来插入 Issue 的数据，重构一下页面。
 
