@@ -1,22 +1,5 @@
-##### The Rails Way
-
 
 - 已添加 font-awesome 为例子，提一下 gem
-
-##### 数据的仓库
-
-创建
-
-    rails g model issues title:string content:text
-
-先用 sql 语句敲几个命令，然后马上转到用 activerecord 语句来插入 Issue 的数据，重构一下页面。
-
-- 先创建数据库
-- 安装 squeal pro
-- 用 sql 命令敲一些日常任务
-- 快速切换到 rails c
-- 可以分成多个视频
-
 
 ##### 给网页加上耳朵
 
@@ -38,18 +21,9 @@
 
 中级内容先不讲：
 
-session 管理，current_user 是怎么来的, authentication ...
-复杂的 route 中级中最好也别讲
-打造常用 form 使用技巧集合
-
-- 一动手做成一个东西为主线，看看能不能把 railsforzombies 中最过瘾的东西也弄过来
-
-一边动手，一边引出 generator migration partial helper layout 这些概念
-一些很重要的概念如 get/post 什么是 REST 都不能讲
-form_tag 等这些重要的功能也不能往深处讲，不然就拔不出来了
-内容就非常丰满了
-如果篇幅允许，讲一下部署到 digitalocean
-
-例子还是选择 http://offline.happycasts.net/
-
-评论和 News 中多给加上一个 author_name
+- session 管理，current_user 是怎么来的, authentication ...
+  - comments 表里面村上用户的 name 和 email 也可以取出  avtar 来
+- 复杂的 route 中级中最好也别讲
+- 打造常用 form 使用技巧集合
+- 部署到 digitalocean，不讲，最后展望一下就好
+- 例子还是选择 http://offline.happycasts.net/
